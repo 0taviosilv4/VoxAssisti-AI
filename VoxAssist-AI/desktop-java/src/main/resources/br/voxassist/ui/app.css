@@ -1,0 +1,137 @@
+/* VoxAssist AI - tema. Variáveis -vx-* são definidas por tema na raiz (.root). */
+.root {
+    -fx-font-family: "Segoe UI", "Inter", "Noto Sans", "Ubuntu", "System";
+    -fx-background-color: -vx-bg;
+    -fx-focus-color: -vx-accent;
+    -fx-faint-focus-color: transparent;
+}
+.root.theme-dark {
+    -vx-bg: #0F1218; -vx-surface: #181C25; -vx-surface-2: #222836;
+    -vx-text: #F2F4F8; -vx-muted: #9AA3B5; -vx-border: #2E3547;
+    -vx-accent-text: #FFFFFF; -vx-danger: #D93B41; -vx-danger-text: #FFFFFF;
+}
+.root.theme-light {
+    -vx-bg: #F4F6FA; -vx-surface: #FFFFFF; -vx-surface-2: #E9EDF5;
+    -vx-text: #12161F; -vx-muted: #4F5A70; -vx-border: #C3CBDA;
+    -vx-accent-text: #FFFFFF; -vx-danger: #C62828; -vx-danger-text: #FFFFFF;
+}
+.root.theme-contrast {
+    -vx-bg: #000000; -vx-surface: #000000; -vx-surface-2: #1C1C1C;
+    -vx-text: #FFFFFF; -vx-muted: #E6E6E6; -vx-border: #FFFFFF;
+    -vx-accent-text: #000000; -vx-danger: #FF5C5C; -vx-danger-text: #000000;
+}
+
+.label { -fx-text-fill: -vx-text; }
+.vx-muted { -fx-text-fill: -vx-muted; }
+.vx-h1 { -fx-font-size: 1.9em; -fx-font-weight: bold; }
+.vx-h2 { -fx-font-size: 1.3em; -fx-font-weight: bold; }
+.vx-icon { -fx-fill: -vx-text; }
+
+/* Barra lateral */
+.vx-sidebar {
+    -fx-background-color: -vx-surface;
+    -fx-border-color: transparent -vx-border transparent transparent;
+    -fx-border-width: 0 1 0 0;
+    -fx-padding: 22 16 22 16;
+}
+.vx-brand { -fx-font-size: 1.6em; -fx-font-weight: bold; -fx-text-fill: -vx-accent; }
+.vx-nav {
+    -fx-background-color: transparent; -fx-text-fill: -vx-text;
+    -fx-background-radius: 14; -fx-alignment: CENTER_LEFT;
+    -fx-padding: 14 18 14 18; -fx-font-size: 1.05em; -fx-cursor: hand;
+    -fx-border-color: transparent; -fx-border-width: 3; -fx-border-radius: 14;
+}
+.vx-nav:hover { -fx-background-color: -vx-surface-2; }
+.vx-nav:focused { -fx-border-color: -vx-accent; }
+.vx-nav:selected { -fx-background-color: -vx-accent; -fx-text-fill: -vx-accent-text; -fx-font-weight: bold; }
+.vx-nav:selected .vx-icon { -fx-fill: -vx-accent-text; }
+
+/* Botões de ação */
+.vx-btn {
+    -fx-background-color: -vx-surface-2; -fx-text-fill: -vx-text;
+    -fx-background-radius: 16; -fx-padding: 16 28 16 28;
+    -fx-font-size: 1.1em; -fx-font-weight: bold; -fx-cursor: hand;
+    -fx-border-color: -vx-border; -fx-border-width: 2; -fx-border-radius: 16;
+}
+.vx-btn:hover { -fx-background-color: derive(-vx-surface-2, 12%); }
+.vx-btn:focused { -fx-border-color: -vx-accent; -fx-border-width: 3; }
+.vx-btn:pressed { -fx-background-color: -vx-accent; -fx-text-fill: -vx-accent-text; }
+.vx-primary { -fx-background-color: -vx-accent; -fx-text-fill: -vx-accent-text; -fx-border-color: transparent; }
+.vx-primary:hover { -fx-background-color: derive(-vx-accent, 12%); }
+.vx-primary .vx-icon { -fx-fill: -vx-accent-text; }
+.vx-danger { -fx-background-color: -vx-danger; -fx-text-fill: -vx-danger-text; -fx-border-color: transparent; }
+.vx-danger:hover { -fx-background-color: derive(-vx-danger, 12%); }
+.vx-danger .vx-icon { -fx-fill: -vx-danger-text; }
+
+/* Teclado */
+.vx-keyboard-panel {
+    -fx-background-color: -vx-surface; -fx-background-radius: 20;
+    -fx-border-color: -vx-border; -fx-border-radius: 20; -fx-padding: 16;
+}
+.vx-key {
+    -fx-background-color: -vx-surface-2; -fx-text-fill: -vx-text;
+    -fx-background-radius: 14; -fx-font-size: 1.3em; -fx-font-weight: bold; -fx-cursor: hand;
+    -fx-border-color: -vx-border; -fx-border-radius: 14; -fx-padding: 0;
+}
+.vx-key:hover { -fx-background-color: derive(-vx-surface-2, 14%); }
+.vx-key:pressed { -fx-background-color: -vx-accent; -fx-text-fill: -vx-accent-text; }
+.vx-key-special { -fx-background-color: -vx-bg; -fx-font-size: 1.05em; }
+.vx-key-active { -fx-background-color: -vx-accent; -fx-text-fill: -vx-accent-text; }
+.dwell-bar { -fx-fill: -vx-accent; -fx-arc-width: 6; -fx-arc-height: 6; }
+.vx-suggestions { -fx-padding: 0 4 0 4; }
+.vx-chip {
+    -fx-background-color: -vx-surface-2; -fx-text-fill: -vx-text; -fx-background-radius: 28;
+    -fx-padding: 10 22 10 22; -fx-font-size: 1.15em; -fx-cursor: hand;
+    -fx-border-color: -vx-accent; -fx-border-radius: 28; -fx-border-width: 2;
+}
+
+/* Área de escrita */
+.vx-editor {
+    -fx-background-color: -vx-surface; -fx-background-radius: 20;
+    -fx-border-color: -vx-border; -fx-border-width: 2; -fx-border-radius: 20;
+    -fx-font-size: 2em; -fx-text-fill: -vx-text; -fx-padding: 6;
+    -fx-highlight-fill: -vx-accent; -fx-highlight-text-fill: -vx-accent-text;
+    -fx-prompt-text-fill: -vx-muted;
+}
+.vx-editor .scroll-pane, .vx-editor .viewport, .vx-editor .content { -fx-background-color: transparent; }
+.vx-editor .text { -fx-fill: -vx-text; }
+.vx-editor:focused { -fx-border-color: -vx-accent; }
+
+/* Cartões, selos, status */
+.vx-card {
+    -fx-background-color: -vx-surface; -fx-background-radius: 20;
+    -fx-border-color: -vx-border; -fx-border-radius: 20; -fx-padding: 24;
+    -fx-effect: dropshadow(gaussian, rgba(0,0,0,0.18), 18, 0, 0, 4);
+}
+.vx-badge {
+    -fx-background-color: -vx-accent; -fx-text-fill: -vx-accent-text;
+    -fx-background-radius: 20; -fx-padding: 4 14 4 14; -fx-font-weight: bold;
+}
+.vx-badge { -fx-text-fill: -vx-accent-text; }
+.vx-status {
+    -fx-background-color: -vx-surface; -fx-padding: 12 28 12 28;
+    -fx-border-color: -vx-border transparent transparent transparent; -fx-border-width: 1 0 0 0;
+}
+.vx-scroll, .vx-scroll > .viewport { -fx-background-color: transparent; }
+
+/* Controles de configuração */
+.vx-seg {
+    -fx-background-color: -vx-surface-2; -fx-text-fill: -vx-text; -fx-background-radius: 12;
+    -fx-padding: 12 22 12 22; -fx-cursor: hand; -fx-border-color: -vx-border; -fx-border-radius: 12;
+}
+.vx-seg:selected { -fx-background-color: -vx-accent; -fx-text-fill: -vx-accent-text; -fx-font-weight: bold; }
+.vx-seg:focused { -fx-border-color: -vx-accent; -fx-border-width: 3; }
+.vx-swatch { -fx-min-width: 40; -fx-min-height: 40; -fx-background-radius: 50; -fx-cursor: hand; -fx-border-color: -vx-border; -fx-border-radius: 50; }
+.vx-swatch:focused { -fx-border-color: -vx-text; -fx-border-width: 3; }
+.slider .track { -fx-background-color: -vx-border; }
+.slider .thumb { -fx-background-color: -vx-accent; }
+.check-box .label { -fx-text-fill: -vx-text; }
+.check-box .box { -fx-background-color: -vx-surface-2; -fx-border-color: -vx-border; -fx-border-radius: 4; -fx-background-radius: 4; }
+.check-box:selected .box { -fx-background-color: -vx-accent; }
+.check-box:selected .mark { -fx-background-color: -vx-accent-text; }
+
+/* Emergência */
+.vx-emergency { -fx-background-color: #B00020; }
+.vx-emergency-title { -fx-text-fill: white; -fx-font-size: 5em; -fx-font-weight: bold; }
+.vx-emergency-text { -fx-text-fill: white; -fx-font-size: 2em; }
+.vx-emergency-close { -fx-background-color: white; -fx-text-fill: #B00020; -fx-font-size: 1.4em; }

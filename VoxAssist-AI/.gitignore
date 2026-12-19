@@ -1,0 +1,25 @@
+# Maven / Java
+target/
+*.class
+*.jar
+# IDEs
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+# Sistema
+.DS_Store
+Thumbs.db
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+# Dados pessoais e modelos (nunca versionar)
+*.voxprofile
+voice-data/
+recordings/
+*.wav
+models/
